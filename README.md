@@ -1,16 +1,26 @@
-# React + Vite
+# Raj Wealth Journey
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Personal brand portfolio for Raj Wealth Journey, focused on stock market learning, equities, IPOs, and investing education.
 
-Currently, two official plugins are available:
+## Live portfolio
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[Visit Raj Wealth Journey](https://rajkumar-1605.github.io/rajwealthjourney/)
 
-## React Compiler
+The site will be available after the GitHub Pages deployment workflow completes successfully.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Deployments
 
-## Expanding the Oxlint configuration
+GitHub Actions builds the Vite app and publishes the `dist` directory to GitHub Pages whenever changes are pushed to `main`.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Local development
+
+```bash
+npm ci
+npm run dev
+```
+
+Create a production build with:
+
+```bash
+npm run build
+```
